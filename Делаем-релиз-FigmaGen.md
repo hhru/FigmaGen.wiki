@@ -37,4 +37,7 @@ _Tag создается автоматически_
 
 - Обновляем в https://github.com/hhru/homebrew-tap
  версию FigmaGen и sha256 в FigmaGen.rb 
-- Для создания суммы используем команду ```shasum -a 256 url_указанный_в_FigmaGen.rb```
+- Для создания суммы используем команду:
+```bash
+curl -sSL url_указанный_в_FigmaGen.rb_с_обновленным_значением_версии | shasum -a 256
+```
